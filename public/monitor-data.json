@@ -1,18 +1,11 @@
 {
-  "generatedAt": "2026-12-12T19:45:01.720Z",
+  "generatedAt": "2026-12-13T08:13:02.908Z",
   "components": {
     "app": {
       "status": "operational",
-      "latencyMs": 350,
-      "lastChecked": "2026-12-12T19:44:56.475Z",
+      "latencyMs": 504,
+      "lastChecked": "2026-12-13T08:12:58.898Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -635,21 +628,21 @@
           "checks": 2,
           "down": 0,
           "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
+          "down": 0,
+          "uptime": 100
         }
       ]
     },
     "auth": {
       "status": "operational",
-      "latencyMs": 614,
-      "lastChecked": "2026-12-12T19:44:57.104Z",
+      "latencyMs": 404,
+      "lastChecked": "2026-12-13T08:12:59.307Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "major",
@@ -1272,21 +1265,21 @@
           "checks": 2,
           "down": 0,
           "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
+          "down": 0,
+          "uptime": 100
         }
       ]
     },
     "database": {
       "status": "operational",
-      "latencyMs": 586,
-      "lastChecked": "2026-12-12T19:44:57.690Z",
+      "latencyMs": 344,
+      "lastChecked": "2026-12-13T08:12:59.651Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -1909,21 +1902,21 @@
           "checks": 2,
           "down": 0,
           "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
+          "down": 0,
+          "uptime": 100
         }
       ]
     },
     "media": {
       "status": "operational",
-      "latencyMs": 368,
-      "lastChecked": "2026-12-12T19:44:58.061Z",
+      "latencyMs": 221,
+      "lastChecked": "2026-12-13T08:12:59.875Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -2546,21 +2539,21 @@
           "checks": 2,
           "down": 0,
           "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
+          "down": 0,
+          "uptime": 100
         }
       ]
     },
     "api": {
       "status": "operational",
-      "latencyMs": 1722,
-      "lastChecked": "2026-12-12T19:44:59.783Z",
+      "latencyMs": 1520,
+      "lastChecked": "2026-12-13T08:13:01.395Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -3181,6 +3174,13 @@
           "date": "2026-12-12",
           "status": "operational",
           "checks": 2,
+          "down": 0,
+          "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
           "down": 0,
           "uptime": 100
         }
@@ -3188,16 +3188,9 @@
     },
     "ai": {
       "status": "operational",
-      "latencyMs": 854,
-      "lastChecked": "2026-12-12T19:45:01.280Z",
+      "latencyMs": 556,
+      "lastChecked": "2026-12-13T08:13:02.452Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -3818,6 +3811,13 @@
           "date": "2026-12-12",
           "status": "operational",
           "checks": 2,
+          "down": 0,
+          "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
           "down": 0,
           "uptime": 100
         }
@@ -3825,16 +3825,9 @@
     },
     "notifications": {
       "status": "operational",
-      "latencyMs": 439,
-      "lastChecked": "2026-12-12T19:45:01.720Z",
+      "latencyMs": 456,
+      "lastChecked": "2026-12-13T08:13:02.908Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "degraded",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -4455,6 +4448,13 @@
           "date": "2026-12-12",
           "status": "operational",
           "checks": 2,
+          "down": 0,
+          "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
           "down": 0,
           "uptime": 100
         }
@@ -4462,16 +4462,9 @@
     },
     "billing": {
       "status": "operational",
-      "latencyMs": 642,
-      "lastChecked": "2026-12-12T19:45:00.425Z",
+      "latencyMs": 500,
+      "lastChecked": "2026-12-13T08:13:01.895Z",
       "days": [
-        {
-          "date": "2026-09-14",
-          "status": "operational",
-          "checks": 6,
-          "down": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-09-15",
           "status": "operational",
@@ -5092,6 +5085,13 @@
           "date": "2026-12-12",
           "status": "operational",
           "checks": 2,
+          "down": 0,
+          "uptime": 100
+        },
+        {
+          "date": "2026-12-13",
+          "status": "operational",
+          "checks": 1,
           "down": 0,
           "uptime": 100
         }
